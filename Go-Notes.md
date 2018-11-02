@@ -61,23 +61,6 @@
 * Creator of nodejs left to work on Go
 * Go is great because it is easy to learn syntax and it also has the constraints of being a compiled language that checks syntax and compiles the code and tells you when you do things wrong. It also is static rather than dynamic so you have to learn about types and values. BEST CHOICE!!!
 
-How to Succeed
-* You can tell the future by the seeds you plant today. That wich you sow, that which you will harvest. Every day realize you are cultivating a garden that will give you life. Put in the effort and time to plant a garden and get a good crop. #1 factor for success is grit. Persistence, doing it every day and learning and working the garden and training every day. Work toward the goal every day.
-* Angela Duckworth — TED talk
-* Time on Task — if you want to get good at programming, you need to set aside time to do it every day. How to focus on making this a priority of your life. Level of fierce dedication and focus. Bill Gates and Warren Buffett said the ability to have this type of focus was their factor for success. 
-    * If you want to be successful, get in front of what’s coming and let it hit you.
-* 7 habits of highly successful people.
-    * Be proactive - do something
-    * Begin with an end in mind — learn the Go programming language
-    * Put first things first!! — Goal is to learn and get out there and just DO IT
-    * Be kind
-* It can seem like a long journey to learn to do something. Drop by drop the bucket gets filled. 
-    * Outliers book by Malcolm Gladwell — 10 years 4hrs a day, you will become an expert
-    * Persistently, patiently you are bound to succeed
-
-Create courses
-* Webcam and Camtasia (200)
-* OBS Studio
 
 Golang
 * You must set up your computer and your code for efficiency and team productivity.
