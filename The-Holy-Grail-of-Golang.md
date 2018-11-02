@@ -1,3 +1,4 @@
 [Go Overview](https://github.com/espey/go-training/wiki/Overview-of-Go)<br/>
 [Go Environment Basics](https://github.com/espey/go-training/wiki/Go-Environment-Basics)<br/>
-[Control Flow](https://github.com/espey/go-training/wiki/Control-Flow)
+[Control Flow](https://github.com/espey/go-training/wiki/Control-Flow)<br/>
+[Packages](https://github.com/espey/go-training/wiki/Packages)
