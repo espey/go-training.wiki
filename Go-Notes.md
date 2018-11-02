@@ -16,7 +16,7 @@
     * Efficient execution
         * Really fast/performant
     * Ease of programming
-            * Language should provide first-class support for some sort of concurrency or parallelism. Resource management would be tractable in a concurrent program, garbage collection and safe automatic memory management would be required.
+        * Language should provide first-class support for some sort of concurrency or parallelism. Resource management would be tractable in a concurrent program, garbage collection and safe automatic memory management would be required.
 * Go is good for:
     * Web services at scale
         * google is rewriting a lot of their infra with go (youtube is all go!)
