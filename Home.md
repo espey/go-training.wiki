@@ -1,1 +1,1 @@
-Welcome to the go-training wiki!
+[Go Overview](https://github.com/espey/go-training/wiki/Overview-of-Go)
