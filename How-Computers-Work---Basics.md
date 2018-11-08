@@ -45,5 +45,5 @@
     * 1000 mb = gb
         * You can figure out how many 1s and 0s drive sizes can store
 * Numeral systems
-    * counting numbers. Hexadecimal, binary, decimal.
-* Machine language
+    * Systems for counting numbers. Hexadecimal, binary, decimal.
+
