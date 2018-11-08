@@ -7,3 +7,18 @@
                 * Double equal sign is for equality comparison
                 * Single equal sign is for assignment
                     * But, both are considered operators
+
+* Numeric Types
+    * Integers and Floating Point numbers
+        * Integers do not have decimals, floating point decimals do. Integers are whole numbers. Floating point numbers are known as real numbers.
+    * If you need to specify precision of bits, you can use very precise types of data points. But in general, you can use int and float64.
+    * Any number you use in go is a literal number, or a constant.
+    * You cannot declare a variable as an int and then assign it a floating number.
+    * There are uints and just ints
+        * Ints can go from negative to positive
+        * Ints can only be positive numbers.
+            * 8 bits we can only assign numbers from 0 to 255 for uint and -128 to 127 for int
+        * Int is either 32 or 64 bits, they are implementation specific sizes. When you compile the program to run on a processor it will optimize how to use int for the processor you are using
+    * All numeric types are distinct except
+        * Byte which is an alias for uint8
+        * Rune which is an alias for int32
