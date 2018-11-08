@@ -3,3 +3,4 @@
 [Control Flow](https://github.com/espey/go-training/wiki/Control-Flow)<br/>
 [Packages](https://github.com/espey/go-training/wiki/Packages)<br/>
 [Basic Go Identifiers](https://github.com/espey/go-training/wiki/Basic-Go-Identifiers)
+[Types](https://github.com/espey/go-training/wiki/Types)
