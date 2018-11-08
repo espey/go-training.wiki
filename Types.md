@@ -22,3 +22,11 @@
     * All numeric types are distinct except
         * Byte which is an alias for uint8
         * Rune which is an alias for int32
+
+* String
+    * You can create strings with double quotes or with backticks
+    * A string value is a sequence of bytes, a slice of bytes. 
+        * A byte is a type, so you can use conversion to convert the string to a slice of byte
+    * A utf-8 code point is 1 to 4 bytes and corresponds to characters. Characters can be represented by the same code points. Code points are represented in hex (base 16).
+        * Each code point is referred to as a rune, an alias for int32
+    * String made of slice of bytes and we can print out the slice of bytes. 
