@@ -2,5 +2,5 @@
 [Go Environment Basics](https://github.com/espey/go-training/wiki/Go-Environment-Basics)<br/>
 [Control Flow](https://github.com/espey/go-training/wiki/Control-Flow)<br/>
 [Packages](https://github.com/espey/go-training/wiki/Packages)<br/>
-[Basic Go Identifiers](https://github.com/espey/go-training/wiki/Basic-Go-Identifiers)
+[Basic Go Identifiers](https://github.com/espey/go-training/wiki/Basic-Go-Identifiers)<br/>
 [Types](https://github.com/espey/go-training/wiki/Types)
