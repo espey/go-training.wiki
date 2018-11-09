@@ -47,3 +47,24 @@
 * Numeral systems
     * Systems for counting numbers. Hexadecimal, binary, decimal.
 
+
+* Numeral System
+    * System used to keep track of numbers. 
+        * We use the base 10 decimal in normal situations. 
+            * Number 12 = 1 in the 10s spot and 2 in the 1s spot
+                * Anything to the power of 0 is 1
+        * You can store 0-9 in base 10
+    * Binary is base two and you can use base two just like you use base 10
+        * You can store 0 and 1, that is it.
+        * Following numbers in binary
+            * 1 = 1
+            * 2 = 10
+            * 3 = 11
+            * 4 = 100
+    * Base 16 — 0 through 9 and then letters of the alphabet a, b, c, d, e, f
+        * A =10
+        * B = 11
+        * C = 12
+        * D = 13
+        * E = 14
+        * F = 15
