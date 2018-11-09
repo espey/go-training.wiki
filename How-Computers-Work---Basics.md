@@ -46,9 +46,6 @@
         * You can figure out how many 1s and 0s drive sizes can store
 * Numeral systems
     * Systems for counting numbers. Hexadecimal, binary, decimal.
-
-
-* Numeral System
     * System used to keep track of numbers. 
         * We use the base 10 decimal in normal situations. 
             * Number 12 = 1 in the 10s spot and 2 in the 1s spot
