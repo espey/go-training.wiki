@@ -5,5 +5,6 @@
         * Sequence
         * Loop/iterative
         * Conditional
-    * Control flow is how a computer reads in code. The order in which statements or function calls of imperative program are executed. How the computer reads the code.
+          * if statements (do one thing if it meets a condition, do another thing if it meets another condition, etc.)
+    * Control flow is how a computer reads in code/a program. The order in which statements or function calls of imperative program are executed. How the computer reads the code.
 * When you leave func main() the program is done, within func main, you can run into loops and conditionals.
