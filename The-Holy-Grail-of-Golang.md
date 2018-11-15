@@ -6,4 +6,5 @@
 [Basic Go Identifiers](https://github.com/espey/go-training/wiki/Basic-Go-Identifiers)<br/>
 [Types](https://github.com/espey/go-training/wiki/Types)<br/>
 [Constants](https://github.com/espey/go-training/wiki/Constants)<br/>
-[Iota](https://github.com/espey/go-training/wiki/Iota)
+[Iota](https://github.com/espey/go-training/wiki/Iota)<br/>
+[Loops](https://github.com/espey/go-training/wiki/Loops)
