@@ -7,4 +7,5 @@
 [Types](https://github.com/espey/go-training/wiki/Types)<br/>
 [Constants](https://github.com/espey/go-training/wiki/Constants)<br/>
 [Iota](https://github.com/espey/go-training/wiki/Iota)<br/>
-[Loops](https://github.com/espey/go-training/wiki/Loops)
+[Loops](https://github.com/espey/go-training/wiki/Loops)<br/>
+[Data Structure](https://github.com/espey/go-training/wiki/Data-Structure)
