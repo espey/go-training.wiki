@@ -19,3 +19,9 @@ Data structures allow us to group different values together. The values can be o
         * string is the key (goes between the braces)
         * int is the value
             * The entire thing including the stuff in the {} is the composite literal
+
+* Struct — aggregates together values of different types (a composite data structure). A data structure (struct) which allows composition of values of different types. Aggregate data type.
+    * looks like an object, or a class — you create something and then create instances of it. A good approximation for an object or a class. You are creating a value of type.
+        * Example - the value of type person would be assigned to p1 and p2 in struct.go example program
+    * Allow you to aggregate values of different types
+    * Structs can be called composite data types, aggregate data types, or complex data types
