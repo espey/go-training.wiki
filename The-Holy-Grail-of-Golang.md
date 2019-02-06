@@ -8,4 +8,5 @@
 [Constants](https://github.com/espey/go-training/wiki/Constants)<br/>
 [Iota](https://github.com/espey/go-training/wiki/Iota)<br/>
 [Loops](https://github.com/espey/go-training/wiki/Loops)<br/>
-[Data Structures](https://github.com/espey/go-training/wiki/Data-Structure)
+[Data Structures](https://github.com/espey/go-training/wiki/Data-Structure)<br/>
+[Functions](https://github.com/espey/go-training/wiki/Functions)
