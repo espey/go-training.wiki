@@ -3,3 +3,5 @@ Functions
 * Functions start with the word func (a Go keyword) and it can contain a receiver, an identifier and a returns. It then has the code that it will run. Functions do not need to have receivers, identifiers or returns.
 * When you call a function — you can specify what arguments you pass into it. When you define a function ou create paramaters.
   * Know the difference between parameters and arguments — we define func with parameters (if any) and we call our func and pass in arguments (if any).
+* Basic function format: func (r receiver — this is optional) identifier(parameters(s)) (return(s)) {code}
+* variadic parameter — When you create a function which takes an unlimited number of arguments. It uses the lexical element operator (…T) to signify the variadic parameter (the T represents some type)
